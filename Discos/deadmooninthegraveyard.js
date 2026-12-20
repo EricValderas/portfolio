@@ -1,16 +1,16 @@
 export const deadmooninthegraveyard = [
         [
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
+          "Dead Moon - Graveyard",
+          "Dead Moon - Out On A Wire",
+          "Dead Moon - Can´t Help Falling in Love",
+          "Dead Moon - Parchment Farm",
+          "Dead Moon - Dead in the Saddle",
 
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
+          "Dead Moon - Hey Joe",
+          "Dead Moon - Don´t Burn the Fires",
+          "Dead Moon - Where Did I Go Wrong",
+          "Dead Moon - Remember Me",
+          "Dead Moon - I Hate the Blues",
 
         ],
         [
@@ -26,17 +26,17 @@ export const deadmooninthegraveyard = [
         "https://www.dropbox.com/scl/fi/h82yvbqmz0bmojh8a4zr9/10-Dead-Moon-I-Hate-the-Blues.mp3?rlkey=4vgma7fhz6m2nm4mef40re1c9&st=54pue8bz&dl=1",
         ],
         [
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/ca8od5buclao53dce6v7s/deadmoongraveyard.jpg?rlkey=q11tf2cteaa22fbjx3dtc2sv5&st=80c3west&dl=1",
+        "https://www.dropbox.com/scl/fi/ca8od5buclao53dce6v7s/deadmoongraveyard.jpg?rlkey=q11tf2cteaa22fbjx3dtc2sv5&st=80c3west&dl=1",
+        "https://www.dropbox.com/scl/fi/ca8od5buclao53dce6v7s/deadmoongraveyard.jpg?rlkey=q11tf2cteaa22fbjx3dtc2sv5&st=80c3west&dl=1",
+        "https://www.dropbox.com/scl/fi/ca8od5buclao53dce6v7s/deadmoongraveyard.jpg?rlkey=q11tf2cteaa22fbjx3dtc2sv5&st=80c3west&dl=1",
+        "https://www.dropbox.com/scl/fi/ca8od5buclao53dce6v7s/deadmoongraveyard.jpg?rlkey=q11tf2cteaa22fbjx3dtc2sv5&st=80c3west&dl=1",
 
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/ca8od5buclao53dce6v7s/deadmoongraveyard.jpg?rlkey=q11tf2cteaa22fbjx3dtc2sv5&st=80c3west&dl=1",
+        "https://www.dropbox.com/scl/fi/ca8od5buclao53dce6v7s/deadmoongraveyard.jpg?rlkey=q11tf2cteaa22fbjx3dtc2sv5&st=80c3west&dl=1",
+        "https://www.dropbox.com/scl/fi/ca8od5buclao53dce6v7s/deadmoongraveyard.jpg?rlkey=q11tf2cteaa22fbjx3dtc2sv5&st=80c3west&dl=1",
+        "https://www.dropbox.com/scl/fi/ca8od5buclao53dce6v7s/deadmoongraveyard.jpg?rlkey=q11tf2cteaa22fbjx3dtc2sv5&st=80c3west&dl=1",
+        "https://www.dropbox.com/scl/fi/ca8od5buclao53dce6v7s/deadmoongraveyard.jpg?rlkey=q11tf2cteaa22fbjx3dtc2sv5&st=80c3west&dl=1",
 
       ] 
       ];

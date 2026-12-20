@@ -526,6 +526,8 @@ function functionNext(){
       //Surf Music - EricVDeveloper dropbox
       //Blues - Amrum Valderas
       //Indie - Pop - Tigresaivychuela
+      //Reggae - Ericcirecir
+      //Flamenco - Papochopacho hotmail
 
       
       

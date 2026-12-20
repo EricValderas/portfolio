@@ -1,8 +1,8 @@
  export const decontrol = [
         [
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
+          "Discharge - Decontrol",
+          "Discharge - It´s no tv sketch",
+          "Discharge - Tomorrow belong to us",
        
         ],
         [
@@ -11,9 +11,9 @@
         "https://www.dropbox.com/scl/fi/hy7o7wwn5n6tz7fcnza2m/tomorrow-belong-to-us.mp3?rlkey=13b5nxtti4mw7gjutioiykd2b&st=80owugy4&dl=1",
         ],
         [
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/j35muhcln11r8714a4d4f/Decontrol.jpg?rlkey=a5fp9xftqxf36gb5b47of1udj&st=p7n13tv4&dl=1",
+        "https://www.dropbox.com/scl/fi/j35muhcln11r8714a4d4f/Decontrol.jpg?rlkey=a5fp9xftqxf36gb5b47of1udj&st=p7n13tv4&dl=1",
+        "https://www.dropbox.com/scl/fi/j35muhcln11r8714a4d4f/Decontrol.jpg?rlkey=a5fp9xftqxf36gb5b47of1udj&st=p7n13tv4&dl=1",
    
       ] 
       ];

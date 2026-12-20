@@ -1,18 +1,18 @@
 export const crimewaves = [
         [
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
+          "Crime Waves - Paranoid Eyes",
+          "Crime Waves - You Can´t Take Away My Brain",
+          "Crime Waves - Head On Fire",
+          "Crime Waves - It´s All Lost",
+          "Crime-Waves  Endless Void",
 
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
+          "Crime Waves - Nervous Wreck",
+          "Crime Waves - Boy Can I Dance Good",
+          "Crime Waves - No Reason 2 Live",
+          "Crime Waves - Stay Away From Me",
+          "Crime Waves - Going Down",
 
-          "Sweeping Promises - Blue",
+          "Crime Waves - I Wanna Be Dead",
           
 
           
@@ -32,19 +32,19 @@ export const crimewaves = [
         "https://www.dropbox.com/scl/fi/fiixeklowkwy7xg38dcv1/11-Crime-Waves-I-Wanna-Be-Dead.mp3?rlkey=0wmghlsg8egrig0jf7308v6r7&st=5mlc2w21&dl=1",
         ],
         [
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/xbmd9yh65m3bvfxgu8v7v/crime_waves.jpg?rlkey=v7h5g0i42kl58o9oagxovlm75&st=ndmrqvm2&dl=1",
+        "https://www.dropbox.com/scl/fi/xbmd9yh65m3bvfxgu8v7v/crime_waves.jpg?rlkey=v7h5g0i42kl58o9oagxovlm75&st=ndmrqvm2&dl=1",
+        "https://www.dropbox.com/scl/fi/xbmd9yh65m3bvfxgu8v7v/crime_waves.jpg?rlkey=v7h5g0i42kl58o9oagxovlm75&st=ndmrqvm2&dl=1",
+        "https://www.dropbox.com/scl/fi/xbmd9yh65m3bvfxgu8v7v/crime_waves.jpg?rlkey=v7h5g0i42kl58o9oagxovlm75&st=ndmrqvm2&dl=1",
+        "https://www.dropbox.com/scl/fi/xbmd9yh65m3bvfxgu8v7v/crime_waves.jpg?rlkey=v7h5g0i42kl58o9oagxovlm75&st=ndmrqvm2&dl=1",
 
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/xbmd9yh65m3bvfxgu8v7v/crime_waves.jpg?rlkey=v7h5g0i42kl58o9oagxovlm75&st=ndmrqvm2&dl=1",
+        "https://www.dropbox.com/scl/fi/xbmd9yh65m3bvfxgu8v7v/crime_waves.jpg?rlkey=v7h5g0i42kl58o9oagxovlm75&st=ndmrqvm2&dl=1",
+        "https://www.dropbox.com/scl/fi/xbmd9yh65m3bvfxgu8v7v/crime_waves.jpg?rlkey=v7h5g0i42kl58o9oagxovlm75&st=ndmrqvm2&dl=1",
+        "https://www.dropbox.com/scl/fi/xbmd9yh65m3bvfxgu8v7v/crime_waves.jpg?rlkey=v7h5g0i42kl58o9oagxovlm75&st=ndmrqvm2&dl=1",
+        "https://www.dropbox.com/scl/fi/xbmd9yh65m3bvfxgu8v7v/crime_waves.jpg?rlkey=v7h5g0i42kl58o9oagxovlm75&st=ndmrqvm2&dl=1",
         
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/xbmd9yh65m3bvfxgu8v7v/crime_waves.jpg?rlkey=v7h5g0i42kl58o9oagxovlm75&st=ndmrqvm2&dl=1",
         
         
 

@@ -1,19 +1,19 @@
 export const doverdevilcometome = [
         [
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
+          "Dover - Devil came to me",
+          "Dover - Loli Jackson",
+          "Dover - Serenade",
+          "Dover - Winter-Song",
+          "Dover - La monja medalla",
 
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
+          "Dover - Spectrum",
+          "Dover - Rain of the times",
+          "Dover - Pangea",
+          "Dover - Push",
+          "Dover - Judas",
 
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
+          "Dover - Nightmare",
+          "Dover - Sick girl",
 
           
 
@@ -33,20 +33,21 @@ export const doverdevilcometome = [
         "https://www.dropbox.com/scl/fi/rdbj255nkbycaadjc3r5r/12-Dover-Sick-girl.mp3?rlkey=wmevmlb2zldl77jqq6kobhfho&st=5ou6g15q&dl=1",
         ],
         [
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/4x2b1aboafckmynl9c4me/doverdevil.jpg?rlkey=1ivpx3lw96twgjcnlomgzeu1e&st=gmbmmyee&dl=1",
+        "https://www.dropbox.com/scl/fi/4x2b1aboafckmynl9c4me/doverdevil.jpg?rlkey=1ivpx3lw96twgjcnlomgzeu1e&st=gmbmmyee&dl=1",
+        "https://www.dropbox.com/scl/fi/4x2b1aboafckmynl9c4me/doverdevil.jpg?rlkey=1ivpx3lw96twgjcnlomgzeu1e&st=gmbmmyee&dl=1",
+        "https://www.dropbox.com/scl/fi/4x2b1aboafckmynl9c4me/doverdevil.jpg?rlkey=1ivpx3lw96twgjcnlomgzeu1e&st=gmbmmyee&dl=1",
+        "https://www.dropbox.com/scl/fi/4x2b1aboafckmynl9c4me/doverdevil.jpg?rlkey=1ivpx3lw96twgjcnlomgzeu1e&st=gmbmmyee&dl=1",
 
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/4x2b1aboafckmynl9c4me/doverdevil.jpg?rlkey=1ivpx3lw96twgjcnlomgzeu1e&st=gmbmmyee&dl=1",
+        "https://www.dropbox.com/scl/fi/4x2b1aboafckmynl9c4me/doverdevil.jpg?rlkey=1ivpx3lw96twgjcnlomgzeu1e&st=gmbmmyee&dl=1",
+        "https://www.dropbox.com/scl/fi/4x2b1aboafckmynl9c4me/doverdevil.jpg?rlkey=1ivpx3lw96twgjcnlomgzeu1e&st=gmbmmyee&dl=1",
+        "https://www.dropbox.com/scl/fi/4x2b1aboafckmynl9c4me/doverdevil.jpg?rlkey=1ivpx3lw96twgjcnlomgzeu1e&st=gmbmmyee&dl=1",
+        "https://www.dropbox.com/scl/fi/4x2b1aboafckmynl9c4me/doverdevil.jpg?rlkey=1ivpx3lw96twgjcnlomgzeu1e&st=gmbmmyee&dl=1",
+
+        "https://www.dropbox.com/scl/fi/4x2b1aboafckmynl9c4me/doverdevil.jpg?rlkey=1ivpx3lw96twgjcnlomgzeu1e&st=gmbmmyee&dl=1",
+        "https://www.dropbox.com/scl/fi/4x2b1aboafckmynl9c4me/doverdevil.jpg?rlkey=1ivpx3lw96twgjcnlomgzeu1e&st=gmbmmyee&dl=1",
         
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
         
 
       ] 
