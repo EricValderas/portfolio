@@ -49,29 +49,31 @@ export const fourskinsthegood = [
         "https://www.dropbox.com/scl/fi/9iqsc9zerxzhur0mlqplj/Yesterday-s-Heroes_spotdown.org.mp3?rlkey=x82ytytq2eria7redl0veejiz&st=54flsnmo&dl=1",
         ],
         [
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/jfyxhr1fbfqwlthnt6qfq/4-skins-the-good.jpg?rlkey=hgign5f48liw32a8pm0h474xr&st=jz6or8d4&dl=1",
+        "https://www.dropbox.com/scl/fi/jfyxhr1fbfqwlthnt6qfq/4-skins-the-good.jpg?rlkey=hgign5f48liw32a8pm0h474xr&st=jz6or8d4&dl=1",
+        "https://www.dropbox.com/scl/fi/jfyxhr1fbfqwlthnt6qfq/4-skins-the-good.jpg?rlkey=hgign5f48liw32a8pm0h474xr&st=jz6or8d4&dl=1",
+        "https://www.dropbox.com/scl/fi/jfyxhr1fbfqwlthnt6qfq/4-skins-the-good.jpg?rlkey=hgign5f48liw32a8pm0h474xr&st=jz6or8d4&dl=1",
+        "https://www.dropbox.com/scl/fi/jfyxhr1fbfqwlthnt6qfq/4-skins-the-good.jpg?rlkey=hgign5f48liw32a8pm0h474xr&st=jz6or8d4&dl=1",
 
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/jfyxhr1fbfqwlthnt6qfq/4-skins-the-good.jpg?rlkey=hgign5f48liw32a8pm0h474xr&st=jz6or8d4&dl=1",
+        "https://www.dropbox.com/scl/fi/jfyxhr1fbfqwlthnt6qfq/4-skins-the-good.jpg?rlkey=hgign5f48liw32a8pm0h474xr&st=jz6or8d4&dl=1",
+        "https://www.dropbox.com/scl/fi/jfyxhr1fbfqwlthnt6qfq/4-skins-the-good.jpg?rlkey=hgign5f48liw32a8pm0h474xr&st=jz6or8d4&dl=1",
+        "https://www.dropbox.com/scl/fi/jfyxhr1fbfqwlthnt6qfq/4-skins-the-good.jpg?rlkey=hgign5f48liw32a8pm0h474xr&st=jz6or8d4&dl=1",
+        "https://www.dropbox.com/scl/fi/jfyxhr1fbfqwlthnt6qfq/4-skins-the-good.jpg?rlkey=hgign5f48liw32a8pm0h474xr&st=jz6or8d4&dl=1",
 
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        
 
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/jfyxhr1fbfqwlthnt6qfq/4-skins-the-good.jpg?rlkey=hgign5f48liw32a8pm0h474xr&st=jz6or8d4&dl=1",
+        "https://www.dropbox.com/scl/fi/jfyxhr1fbfqwlthnt6qfq/4-skins-the-good.jpg?rlkey=hgign5f48liw32a8pm0h474xr&st=jz6or8d4&dl=1",
+        "https://www.dropbox.com/scl/fi/jfyxhr1fbfqwlthnt6qfq/4-skins-the-good.jpg?rlkey=hgign5f48liw32a8pm0h474xr&st=jz6or8d4&dl=1",
+        "https://www.dropbox.com/scl/fi/jfyxhr1fbfqwlthnt6qfq/4-skins-the-good.jpg?rlkey=hgign5f48liw32a8pm0h474xr&st=jz6or8d4&dl=1",
+        "https://www.dropbox.com/scl/fi/jfyxhr1fbfqwlthnt6qfq/4-skins-the-good.jpg?rlkey=hgign5f48liw32a8pm0h474xr&st=jz6or8d4&dl=1",
+
+        "https://www.dropbox.com/scl/fi/jfyxhr1fbfqwlthnt6qfq/4-skins-the-good.jpg?rlkey=hgign5f48liw32a8pm0h474xr&st=jz6or8d4&dl=1",
+        "https://www.dropbox.com/scl/fi/jfyxhr1fbfqwlthnt6qfq/4-skins-the-good.jpg?rlkey=hgign5f48liw32a8pm0h474xr&st=jz6or8d4&dl=1",
+        "https://www.dropbox.com/scl/fi/jfyxhr1fbfqwlthnt6qfq/4-skins-the-good.jpg?rlkey=hgign5f48liw32a8pm0h474xr&st=jz6or8d4&dl=1",
+        "https://www.dropbox.com/scl/fi/jfyxhr1fbfqwlthnt6qfq/4-skins-the-good.jpg?rlkey=hgign5f48liw32a8pm0h474xr&st=jz6or8d4&dl=1",
+        "https://www.dropbox.com/scl/fi/jfyxhr1fbfqwlthnt6qfq/4-skins-the-good.jpg?rlkey=hgign5f48liw32a8pm0h474xr&st=jz6or8d4&dl=1",
         
 
 

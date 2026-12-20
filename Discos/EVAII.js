@@ -1,9 +1,9 @@
 export const EVAII = [
         [
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
+          "E.V.A - EL ORO",
+          "E.V.A - EL FUEGO",
+          "E.V.A - LA LUNA",
+          "E.V.A - LA MUERTE",
           
 
         ],
@@ -14,12 +14,10 @@ export const EVAII = [
         "https://www.dropbox.com/scl/fi/0yi70ml96ctnhinvxsoj1/E.V.A-II-04-LA-MUERTE.mp3?rlkey=sxltlcfog17anay3uwfi1ax2m&st=rjhyrv74&dl=1",
         ],
         [
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        
-
-
+        "https://www.dropbox.com/scl/fi/fdzq6t6juurhd5b972t5y/eva.jpg?rlkey=bt3tc2pb4b0tw3hy2plk9eslf&st=jqfo0dof&dl=1",
+        "https://www.dropbox.com/scl/fi/fdzq6t6juurhd5b972t5y/eva.jpg?rlkey=bt3tc2pb4b0tw3hy2plk9eslf&st=jqfo0dof&dl=1",
+        "https://www.dropbox.com/scl/fi/fdzq6t6juurhd5b972t5y/eva.jpg?rlkey=bt3tc2pb4b0tw3hy2plk9eslf&st=jqfo0dof&dl=1",
+        "https://www.dropbox.com/scl/fi/fdzq6t6juurhd5b972t5y/eva.jpg?rlkey=bt3tc2pb4b0tw3hy2plk9eslf&st=jqfo0dof&dl=1",
+   
       ] 
       ];

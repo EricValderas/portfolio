@@ -1,10 +1,10 @@
 export const fightwar = [
         [
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
+          "Discharge - Always Restricions",
+          "Discharge - Fight Back",
+          "Discharge - Religion Instigates",
+          "Discharge - Wars no faitytale",
+          "Discharge - you take part in creating the sistem",
           
           
           
@@ -18,11 +18,11 @@ export const fightwar = [
         "https://www.dropbox.com/scl/fi/bhl8d0um5u2w8rxkyusjo/you-take-part-in-creating-the-sistem.mp3?rlkey=dousd1ign2s9wa43bl10dj7hq&st=1w2bxyj1&dl=1",
         ],
         [
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/pd2fbfv1wi373wuigixzs/fight_back.jpg?rlkey=0yyjj4nmpjj9qdbe82hp3imnd&st=6px3qavm&dl=1",
+        "https://www.dropbox.com/scl/fi/pd2fbfv1wi373wuigixzs/fight_back.jpg?rlkey=0yyjj4nmpjj9qdbe82hp3imnd&st=6px3qavm&dl=1",
+        "https://www.dropbox.com/scl/fi/pd2fbfv1wi373wuigixzs/fight_back.jpg?rlkey=0yyjj4nmpjj9qdbe82hp3imnd&st=6px3qavm&dl=1",
+        "https://www.dropbox.com/scl/fi/pd2fbfv1wi373wuigixzs/fight_back.jpg?rlkey=0yyjj4nmpjj9qdbe82hp3imnd&st=6px3qavm&dl=1",
+        "https://www.dropbox.com/scl/fi/pd2fbfv1wi373wuigixzs/fight_back.jpg?rlkey=0yyjj4nmpjj9qdbe82hp3imnd&st=6px3qavm&dl=1",
         
         
         
