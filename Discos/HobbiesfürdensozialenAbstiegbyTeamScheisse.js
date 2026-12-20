@@ -1,13 +1,13 @@
 export const HobbiesfürdensozialenAbstiegbyTeamScheisse = [
         [
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
+          "Wen - Team Scheisse ",
+          "Karstadtdetektiv - Team Scheisse",
+          "Komm-ran - Team Scheisse",
+          "Tag im Park - Team Scheisse",
+          "Putzkraft - Team Scheisse",
 
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
+          "Strull - Hunger for a Way Out",
+          "Hund - Cross Me Out",
           
 
         ],
@@ -21,14 +21,14 @@ export const HobbiesfürdensozialenAbstiegbyTeamScheisse = [
         "https://www.dropbox.com/scl/fi/sbhscdnfb1kuraoqhsdbl/07-Team-Scheisse-Hund.mp3?rlkey=ufgwar1t7pz6axoohueq2ic77&st=ot9m6gz1&dl=1",
         ],
         [
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/1v3va54ellwmz0f7n7dap/teamscheisse.jpg?rlkey=44ticmtxjv703bwe0iag9ih83&st=f9s9v9k0&dl=1",
+        "https://www.dropbox.com/scl/fi/1v3va54ellwmz0f7n7dap/teamscheisse.jpg?rlkey=44ticmtxjv703bwe0iag9ih83&st=f9s9v9k0&dl=1",
+        "https://www.dropbox.com/scl/fi/1v3va54ellwmz0f7n7dap/teamscheisse.jpg?rlkey=44ticmtxjv703bwe0iag9ih83&st=f9s9v9k0&dl=1",
+        "https://www.dropbox.com/scl/fi/1v3va54ellwmz0f7n7dap/teamscheisse.jpg?rlkey=44ticmtxjv703bwe0iag9ih83&st=f9s9v9k0&dl=1",
+        "https://www.dropbox.com/scl/fi/1v3va54ellwmz0f7n7dap/teamscheisse.jpg?rlkey=44ticmtxjv703bwe0iag9ih83&st=f9s9v9k0&dl=1",
 
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/1v3va54ellwmz0f7n7dap/teamscheisse.jpg?rlkey=44ticmtxjv703bwe0iag9ih83&st=f9s9v9k0&dl=1",
+        "https://www.dropbox.com/scl/fi/1v3va54ellwmz0f7n7dap/teamscheisse.jpg?rlkey=44ticmtxjv703bwe0iag9ih83&st=f9s9v9k0&dl=1",
         
       ] 
       ];
