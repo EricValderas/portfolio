@@ -1,15 +1,15 @@
 export const cinderwell = [
         [
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
+          "Cinder Well - While the Womb Screams Silently",
+          "Cinder Well - Beyond the Pale",
+          "Cinder - Well Ashes",
+          "Cinder Well Of - Nettles and Roses",
+          "Cinder Well - Signals",
 
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
+          "Cinder Well - The Color of Earth",
+          "Cinder Well - August",
+          "Cinder Well - Shadows of Leaves on Red Brick",
+          "Cinder Well - The Wise Man`s Song Original Theme from Small Prophets",
          
         ],
         [
