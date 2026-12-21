@@ -1,10 +1,10 @@
 export const insomniomaqueta = [
         [
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
+          "I dont want - Insomnio",
+          "In the city - Insomnio",
+          "Alone in the crowd - Insomnio",
+          "Quick wayout - Insomnio",
+          "Lifetime - Insomnio",
 
         ],
         [
@@ -15,12 +15,11 @@ export const insomniomaqueta = [
         "https://www.dropbox.com/scl/fi/4jjyqplvmfrgohuvjqwos/05-insomnio-lifetime.mp3.mp3?rlkey=v960tj944mdma9m2aewdgd9sy&st=6lmu6xio&dl=1",
         ],
         [
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-
+        "https://www.dropbox.com/scl/fi/luzfyqmcrc11d609fnyiw/insomnio-portada.jpg?rlkey=0rqyn57bzs2ytcy8tgietz12n&st=f6pyw5bj&dl=1",
+        "https://www.dropbox.com/scl/fi/luzfyqmcrc11d609fnyiw/insomnio-portada.jpg?rlkey=0rqyn57bzs2ytcy8tgietz12n&st=f6pyw5bj&dl=1",
+        "https://www.dropbox.com/scl/fi/luzfyqmcrc11d609fnyiw/insomnio-portada.jpg?rlkey=0rqyn57bzs2ytcy8tgietz12n&st=f6pyw5bj&dl=1",
+        "https://www.dropbox.com/scl/fi/luzfyqmcrc11d609fnyiw/insomnio-portada.jpg?rlkey=0rqyn57bzs2ytcy8tgietz12n&st=f6pyw5bj&dl=1",
+        "https://www.dropbox.com/scl/fi/luzfyqmcrc11d609fnyiw/insomnio-portada.jpg?rlkey=0rqyn57bzs2ytcy8tgietz12n&st=f6pyw5bj&dl=1",
 
       ] 
       ];

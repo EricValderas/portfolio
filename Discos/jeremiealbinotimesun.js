@@ -1,21 +1,21 @@
 export const jeremiealbinotimesun = [
         [
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
+          "I Don´t Mind Waiting - Jeremie Albino",
+          "Baby Ain´t It Cold Outside - Jeremie Albino",
+          "Let Me Lay My Head - Jeremie Albino",
+          "Our Time In The Sun - Jeremie Albino",
+          "Rolling Down The 405 - Jeremie Albino",
 
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
+          "So Many Ways To Say I Love You - Jeremie Albino",
+          "Struggling With The Bottle - Jeremie Albino",
+          "Give It To Me One Last Time - Jeremie Albino",
+          "Dinner Bell - Jeremie Albino",
+          "Since I ve Been Knowing You - Jeremie Albino",
           
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
+          "Gimme Some - Jeremie Albino",
+          "Hold Me Tight - Jeremie Albino",
+          "Been Worryin - Jeremie Albino",
+          "Freight Train - Jeremie Albino",
           
           
        
@@ -37,22 +37,22 @@ export const jeremiealbinotimesun = [
         "https://www.dropbox.com/scl/fi/ia43h7vwl56o0vvr9jic9/04-Cat-Clyde-Jeremie-Albino-Freight-Train.mp3?rlkey=50hsxp2o31rhz9pebhpsj6qsv&st=4x9e62k8&dl=1",
         ],
         [
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/bb3kl5q1jl6f45wcat1xg/jeremiealbinoourtime.jpg?rlkey=j2s8hrrp8c3yhom9ojuz16gmu&st=euurhrve&dl=1",
+        "https://www.dropbox.com/scl/fi/bb3kl5q1jl6f45wcat1xg/jeremiealbinoourtime.jpg?rlkey=j2s8hrrp8c3yhom9ojuz16gmu&st=euurhrve&dl=1",
+        "https://www.dropbox.com/scl/fi/bb3kl5q1jl6f45wcat1xg/jeremiealbinoourtime.jpg?rlkey=j2s8hrrp8c3yhom9ojuz16gmu&st=euurhrve&dl=1",
+        "https://www.dropbox.com/scl/fi/bb3kl5q1jl6f45wcat1xg/jeremiealbinoourtime.jpg?rlkey=j2s8hrrp8c3yhom9ojuz16gmu&st=euurhrve&dl=1",
+        "https://www.dropbox.com/scl/fi/bb3kl5q1jl6f45wcat1xg/jeremiealbinoourtime.jpg?rlkey=j2s8hrrp8c3yhom9ojuz16gmu&st=euurhrve&dl=1",
 
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/bb3kl5q1jl6f45wcat1xg/jeremiealbinoourtime.jpg?rlkey=j2s8hrrp8c3yhom9ojuz16gmu&st=euurhrve&dl=1",
+        "https://www.dropbox.com/scl/fi/bb3kl5q1jl6f45wcat1xg/jeremiealbinoourtime.jpg?rlkey=j2s8hrrp8c3yhom9ojuz16gmu&st=euurhrve&dl=1",
+        "https://www.dropbox.com/scl/fi/bb3kl5q1jl6f45wcat1xg/jeremiealbinoourtime.jpg?rlkey=j2s8hrrp8c3yhom9ojuz16gmu&st=euurhrve&dl=1",
+        "https://www.dropbox.com/scl/fi/bb3kl5q1jl6f45wcat1xg/jeremiealbinoourtime.jpg?rlkey=j2s8hrrp8c3yhom9ojuz16gmu&st=euurhrve&dl=1",
+        "https://www.dropbox.com/scl/fi/bb3kl5q1jl6f45wcat1xg/jeremiealbinoourtime.jpg?rlkey=j2s8hrrp8c3yhom9ojuz16gmu&st=euurhrve&dl=1",
 
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/bb3kl5q1jl6f45wcat1xg/jeremiealbinoourtime.jpg?rlkey=j2s8hrrp8c3yhom9ojuz16gmu&st=euurhrve&dl=1",
+        "https://www.dropbox.com/scl/fi/bb3kl5q1jl6f45wcat1xg/jeremiealbinoourtime.jpg?rlkey=j2s8hrrp8c3yhom9ojuz16gmu&st=euurhrve&dl=1",
+        "https://www.dropbox.com/scl/fi/bb3kl5q1jl6f45wcat1xg/jeremiealbinoourtime.jpg?rlkey=j2s8hrrp8c3yhom9ojuz16gmu&st=euurhrve&dl=1",
+        "https://www.dropbox.com/scl/fi/bb3kl5q1jl6f45wcat1xg/jeremiealbinoourtime.jpg?rlkey=j2s8hrrp8c3yhom9ojuz16gmu&st=euurhrve&dl=1",
         
 
         
