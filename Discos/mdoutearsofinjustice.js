@@ -1,14 +1,14 @@
 export const mdoutearsofinjustice = [
         [
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
+          "Funeral for Justice - Mdou Moctar",
+          "Imouhar - Mdou Moctar",
+          "Takoba - Mdou Moctar",
+          "Sousoume Tamacheq - Mdou Moctar",
+          "Imajighen - Mdou Moctar",
 
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
+          "Tchinta - Mdou Moctar",
+          "Oh France - Mdou Moctar",
+          "Modern Slaves - Mdou Moctar",
           
        
         ],
@@ -23,15 +23,16 @@ export const mdoutearsofinjustice = [
         "https://www.dropbox.com/scl/fi/s29s58ogku1oanwieiwci/08-Mdou-Moctar-Modern-Slaves-Injustice-Version.mp3?rlkey=k7c4bh3ywudorvl2q9r5wdb8x&st=39wu5q7o&dl=1",
         ],
         [
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/5k1sid69g5vn23wcx9puq/mdu-moctar.jpg?rlkey=uw9b9fi12799xoveshqi5e0j9&st=xfbk2ckg&dl=1",
+        "https://www.dropbox.com/scl/fi/5k1sid69g5vn23wcx9puq/mdu-moctar.jpg?rlkey=uw9b9fi12799xoveshqi5e0j9&st=xfbk2ckg&dl=1",
+        "https://www.dropbox.com/scl/fi/5k1sid69g5vn23wcx9puq/mdu-moctar.jpg?rlkey=uw9b9fi12799xoveshqi5e0j9&st=xfbk2ckg&dl=1",
+        "https://www.dropbox.com/scl/fi/5k1sid69g5vn23wcx9puq/mdu-moctar.jpg?rlkey=uw9b9fi12799xoveshqi5e0j9&st=xfbk2ckg&dl=1",
+        "https://www.dropbox.com/scl/fi/5k1sid69g5vn23wcx9puq/mdu-moctar.jpg?rlkey=uw9b9fi12799xoveshqi5e0j9&st=xfbk2ckg&dl=1",
 
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/5k1sid69g5vn23wcx9puq/mdu-moctar.jpg?rlkey=uw9b9fi12799xoveshqi5e0j9&st=xfbk2ckg&dl=1",
+        "https://www.dropbox.com/scl/fi/5k1sid69g5vn23wcx9puq/mdu-moctar.jpg?rlkey=uw9b9fi12799xoveshqi5e0j9&st=xfbk2ckg&dl=1",
+        "https://www.dropbox.com/scl/fi/5k1sid69g5vn23wcx9puq/mdu-moctar.jpg?rlkey=uw9b9fi12799xoveshqi5e0j9&st=xfbk2ckg&dl=1",
+       
         
     
       ] 
