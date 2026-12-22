@@ -1,14 +1,14 @@
 export const lesagamemnonzaurevoir = [
         [
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Out Again",
-          "Sweeping Promises - Safe Now",
-          "Sweeping Promises - Falling Forward",
-          "Sweeping Promises - Upright",
-          "Sweeping Promises - Atelier",
-          "Sweeping Promises - An Appetit",
+          "Schnell Wie eine Rakete - Les Agamemnonz",
+          "Tre Grazie - Les Agamemnonz",
+          "Vulkanizer - Les Agamemnonz",
+          "El tremblador - Les Agamemnonz",
+          "Introduction - Les Agamemnonz",
+          "Yuruyuzu - Les Agamemnonz",
+          "Palavas Les Flots - Les Agamemnonz",
+          "Brûlure Indienne - Les-Agamemnonz",
+          "Au Revoir - Les-Agamemnonz",
           
 
         ],
@@ -24,15 +24,17 @@ export const lesagamemnonzaurevoir = [
         "https://www.dropbox.com/scl/fi/lkb8c6v14rh0oq0aoijzt/09-Les-Agamemnonz-Au-Revoir.mp3?rlkey=mku8yboc7yo6gf0xfr92rpq8b&st=9fd5lci8&dl=1",
         ],
         [
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/jrhymqtm9wbtkv17zhf0j/aurevoir.jpg?rlkey=6tcp5xxmobibk4hxhd14colsp&st=vy8v5wiq&dl=1",
+        "https://www.dropbox.com/scl/fi/jrhymqtm9wbtkv17zhf0j/aurevoir.jpg?rlkey=6tcp5xxmobibk4hxhd14colsp&st=vy8v5wiq&dl=1",
+        "https://www.dropbox.com/scl/fi/jrhymqtm9wbtkv17zhf0j/aurevoir.jpg?rlkey=6tcp5xxmobibk4hxhd14colsp&st=vy8v5wiq&dl=1",
+        "https://www.dropbox.com/scl/fi/jrhymqtm9wbtkv17zhf0j/aurevoir.jpg?rlkey=6tcp5xxmobibk4hxhd14colsp&st=vy8v5wiq&dl=1",
+        "https://www.dropbox.com/scl/fi/jrhymqtm9wbtkv17zhf0j/aurevoir.jpg?rlkey=6tcp5xxmobibk4hxhd14colsp&st=vy8v5wiq&dl=1",
+
+        "https://www.dropbox.com/scl/fi/jrhymqtm9wbtkv17zhf0j/aurevoir.jpg?rlkey=6tcp5xxmobibk4hxhd14colsp&st=vy8v5wiq&dl=1",
+        "https://www.dropbox.com/scl/fi/jrhymqtm9wbtkv17zhf0j/aurevoir.jpg?rlkey=6tcp5xxmobibk4hxhd14colsp&st=vy8v5wiq&dl=1",
+        "https://www.dropbox.com/scl/fi/jrhymqtm9wbtkv17zhf0j/aurevoir.jpg?rlkey=6tcp5xxmobibk4hxhd14colsp&st=vy8v5wiq&dl=1",
+        "https://www.dropbox.com/scl/fi/jrhymqtm9wbtkv17zhf0j/aurevoir.jpg?rlkey=6tcp5xxmobibk4hxhd14colsp&st=vy8v5wiq&dl=1",
+        
         
         
       

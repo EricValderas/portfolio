@@ -522,14 +522,7 @@ function functionNext(){
 
  
  
-      //Punk - Huggy Waggy dropbox
-      //Surf Music - EricVDeveloper dropbox
-      //Blues - Amrum Valderas
-      //Indie - Pop - Tigresaivychuela
-      //Reggae - Ericcirecir
-      //Flamenco - Papochopacho hotmail
-      //Atreides Tecumseh clasica
-      //Musica Bego - Marceline Chicle
+      
 
       
       

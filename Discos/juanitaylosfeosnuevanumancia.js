@@ -1,17 +1,19 @@
 export const juanitaylosfeosnuevanumancia = [
         [
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Out Again",
-          "Sweeping Promises - Safe Now",
-          "Sweeping Promises - Falling Forward",
-          "Sweeping Promises - Upright",
-          "Sweeping Promises - Atelier",
-          "Sweeping Promises - An Appetit",
-          "Sweeping Promises - Trust",
-          "Sweeping Promises - Atelier",
-          "Sweeping Promises - An Appetit",
+          "Vallecas - Juanita y Los Feos",
+          "Escupe en la tumba - Juanita y Los Feos",
+          "Vacío - Juanita y Los Feos",
+          "1816 - Juanita y Los Feos",
+          "Cien puñaladas - Juanita y Los Feos",
+
+          "Nunca volveran - Juanita y Los Feos",
+          "Me arrancaría los ojos - Juanita y Los Feos",
+          "No debería - Juanita y Los Feos",
+          "En la casa de tu madre - Juanita y Los Feos",
+          "Revolución caníbal - Juanita y Los Feos",
+          
+          "Noche mas negra - Juanita y Los Feos",
+          "Se ha acabado - Juanita y Los Feos",
         ],
         [
         "https://www.dropbox.com/scl/fi/893s6vnd4n8mv9bk612n9/01-Juanita-y-Los-Feos-Vallecas.mp3?rlkey=6prvgyryb5toq38hsvvx3pbbg&st=wxjmg9d6&dl=1",
@@ -28,18 +30,20 @@ export const juanitaylosfeosnuevanumancia = [
         "https://www.dropbox.com/scl/fi/khzrmqu3z2cr6go8yvgeg/12-Juanita-y-Los-Feos-Se-ha-acabado.mp3?rlkey=iymt07rjjqpk9t6g591pjf1ql&st=xm9tgzg3&dl=1",
         ],
         [
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/dzgr5dpt3ui0bb012urw6/juanitafeos.jpg?rlkey=gksip6w8dg4lcxjjcx78d2z28&st=08rj7ock&dl=1",
+        "https://www.dropbox.com/scl/fi/dzgr5dpt3ui0bb012urw6/juanitafeos.jpg?rlkey=gksip6w8dg4lcxjjcx78d2z28&st=08rj7ock&dl=1",
+        "https://www.dropbox.com/scl/fi/dzgr5dpt3ui0bb012urw6/juanitafeos.jpg?rlkey=gksip6w8dg4lcxjjcx78d2z28&st=08rj7ock&dl=1",
+        "https://www.dropbox.com/scl/fi/dzgr5dpt3ui0bb012urw6/juanitafeos.jpg?rlkey=gksip6w8dg4lcxjjcx78d2z28&st=08rj7ock&dl=1",
+        "https://www.dropbox.com/scl/fi/dzgr5dpt3ui0bb012urw6/juanitafeos.jpg?rlkey=gksip6w8dg4lcxjjcx78d2z28&st=08rj7ock&dl=1",
+
+        "https://www.dropbox.com/scl/fi/dzgr5dpt3ui0bb012urw6/juanitafeos.jpg?rlkey=gksip6w8dg4lcxjjcx78d2z28&st=08rj7ock&dl=1",
+        "https://www.dropbox.com/scl/fi/dzgr5dpt3ui0bb012urw6/juanitafeos.jpg?rlkey=gksip6w8dg4lcxjjcx78d2z28&st=08rj7ock&dl=1",
+        "https://www.dropbox.com/scl/fi/dzgr5dpt3ui0bb012urw6/juanitafeos.jpg?rlkey=gksip6w8dg4lcxjjcx78d2z28&st=08rj7ock&dl=1",
+        "https://www.dropbox.com/scl/fi/dzgr5dpt3ui0bb012urw6/juanitafeos.jpg?rlkey=gksip6w8dg4lcxjjcx78d2z28&st=08rj7ock&dl=1",
+        "https://www.dropbox.com/scl/fi/dzgr5dpt3ui0bb012urw6/juanitafeos.jpg?rlkey=gksip6w8dg4lcxjjcx78d2z28&st=08rj7ock&dl=1",
+
+        "https://www.dropbox.com/scl/fi/dzgr5dpt3ui0bb012urw6/juanitafeos.jpg?rlkey=gksip6w8dg4lcxjjcx78d2z28&st=08rj7ock&dl=1",
+        "https://www.dropbox.com/scl/fi/dzgr5dpt3ui0bb012urw6/juanitafeos.jpg?rlkey=gksip6w8dg4lcxjjcx78d2z28&st=08rj7ock&dl=1",
         
       
       ] 
