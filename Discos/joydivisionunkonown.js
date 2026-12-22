@@ -1,16 +1,16 @@
 export const joydivisionunkonown = [
         [
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
+          "Candidate - Joy Division",
+          "Day of the lords - Joy Division",
+          "Disorder - Joy Division",
+          "I remember nothing - Joy Division",
+          "Insight - Joy Division",
 
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
+          "Interzone - Joy Division",
+          "New dawn fades - Joy Division",
+          "Shadowplay - Joy Division",
+          "She´s lost control - Joy Division",
+          "Wilderness - Joy Division",
 
           
 
@@ -21,6 +21,7 @@ export const joydivisionunkonown = [
         "https://www.dropbox.com/scl/fi/locfdyyq1cfmgrdln1p6c/Disorder-2019-Digital-Master_spotdown.org.mp3?rlkey=bhp50rfyoz3yixu8qbao5lkgg&st=x8k254cb&dl=1",
         "https://www.dropbox.com/scl/fi/160c69qg6y47enli1n5da/I-Remember-Nothing-2019-Digital-Master_spotdown.org.mp3?rlkey=hhnyjikdbxf3uon7l24aqrtme&st=mzu3pt77&dl=1",
         "https://www.dropbox.com/scl/fi/bdfc4hfmoyvuv1m8wxtm6/Insight-2019-Digital-Master_spotdown.org.mp3?rlkey=68uutix47s9pnfbx6r46k06dm&st=ujx3fcve&dl=1",
+
         "https://www.dropbox.com/scl/fi/1cpmiqzau12vh9in9xpkg/Interzone-2019-Digital-Master_spotdown.org.mp3?rlkey=o0qvr4re6r10fmnn95qu60n7r&st=a1h9mawc&dl=1",
         "https://www.dropbox.com/scl/fi/whz02nmo4lqtiwhgwvrhi/New-Dawn-Fades-2019-Digital-Master_spotdown.org.mp3?rlkey=goq6h5aozz96w61fovyrvaf9o&st=dsd6qy2w&dl=1",
         "https://www.dropbox.com/scl/fi/cpmsbsvjac9eav4zkomlb/Shadowplay-2019-Digital-Master_spotdown.org.mp3?rlkey=o4m2hikeiw39h8c86tmpp6faw&st=fcmy7ux8&dl=1",
@@ -28,17 +29,17 @@ export const joydivisionunkonown = [
         "https://www.dropbox.com/scl/fi/fydsd0tsq3f7avtkx7ec1/Wilderness-2019-Digital-Master_spotdown.org.mp3?rlkey=7tal2qivxr2ndqfvldp4o8aux&st=3lm4eybz&dl=1",
         ],
         [
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/8oe1qyjpfwkgck3zrkq1q/joydivisionunkonownpleasures.jpg?rlkey=b8ob5xx74mjkpv6174xm6ybvs&st=s2w7kkt9&dl=1",
+        "https://www.dropbox.com/scl/fi/8oe1qyjpfwkgck3zrkq1q/joydivisionunkonownpleasures.jpg?rlkey=b8ob5xx74mjkpv6174xm6ybvs&st=s2w7kkt9&dl=1",
+        "https://www.dropbox.com/scl/fi/8oe1qyjpfwkgck3zrkq1q/joydivisionunkonownpleasures.jpg?rlkey=b8ob5xx74mjkpv6174xm6ybvs&st=s2w7kkt9&dl=1",
+        "https://www.dropbox.com/scl/fi/8oe1qyjpfwkgck3zrkq1q/joydivisionunkonownpleasures.jpg?rlkey=b8ob5xx74mjkpv6174xm6ybvs&st=s2w7kkt9&dl=1",
+        "https://www.dropbox.com/scl/fi/8oe1qyjpfwkgck3zrkq1q/joydivisionunkonownpleasures.jpg?rlkey=b8ob5xx74mjkpv6174xm6ybvs&st=s2w7kkt9&dl=1",
 
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/8oe1qyjpfwkgck3zrkq1q/joydivisionunkonownpleasures.jpg?rlkey=b8ob5xx74mjkpv6174xm6ybvs&st=s2w7kkt9&dl=1",
+        "https://www.dropbox.com/scl/fi/8oe1qyjpfwkgck3zrkq1q/joydivisionunkonownpleasures.jpg?rlkey=b8ob5xx74mjkpv6174xm6ybvs&st=s2w7kkt9&dl=1",
+        "https://www.dropbox.com/scl/fi/8oe1qyjpfwkgck3zrkq1q/joydivisionunkonownpleasures.jpg?rlkey=b8ob5xx74mjkpv6174xm6ybvs&st=s2w7kkt9&dl=1",
+        "https://www.dropbox.com/scl/fi/8oe1qyjpfwkgck3zrkq1q/joydivisionunkonownpleasures.jpg?rlkey=b8ob5xx74mjkpv6174xm6ybvs&st=s2w7kkt9&dl=1",
+        "https://www.dropbox.com/scl/fi/8oe1qyjpfwkgck3zrkq1q/joydivisionunkonownpleasures.jpg?rlkey=b8ob5xx74mjkpv6174xm6ybvs&st=s2w7kkt9&dl=1",
 
         
 
