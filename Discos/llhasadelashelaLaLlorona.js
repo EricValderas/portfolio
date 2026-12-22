@@ -1,18 +1,18 @@
 export const llhasadelashelaLaLlorona = [
         [
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
+          "De cara a la pared - Lhasa de Sela",
+          "La celestina - Lhasa de Sela",
+          "El desierto - Lhasa de Sela",
+          "Por eso me quedo - Lhasa de Sela",
+          "El payande - Lhasa de Sela",
 
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
+          "Los peces - Lhasa de Sela",
+          "Floricanto - Lhasa de Sela",
+          "Desdenosa - Lhasa de Sela",
+          "El pajaro - Lhasa de Sela",
+          "Mi vanidad - Lhasa de Sela",
           
-          "Sweeping Promises - Hunger for a Way Out",
+          "El arbol del olvido - Lhasa de Sela",
           
        
         ],
@@ -30,19 +30,20 @@ export const llhasadelashelaLaLlorona = [
         "https://www.dropbox.com/scl/fi/u55k2ghj2w6wo4dxvaklc/11-Lhasa-de-Sela-El-arbor-del-olvido.mp3?rlkey=axinh9zsr9arlphuhcseqffee&st=582fuxor&dl=1",
         ],
         [
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/9avjlympufhn8sg67k942/lallorona.jpg?rlkey=s8pcqqajzh9cswrzz20phetce&st=6w5tmv71&dl=1",
+        "https://www.dropbox.com/scl/fi/9avjlympufhn8sg67k942/lallorona.jpg?rlkey=s8pcqqajzh9cswrzz20phetce&st=6w5tmv71&dl=1",
+        "https://www.dropbox.com/scl/fi/9avjlympufhn8sg67k942/lallorona.jpg?rlkey=s8pcqqajzh9cswrzz20phetce&st=6w5tmv71&dl=1",
+        "https://www.dropbox.com/scl/fi/9avjlympufhn8sg67k942/lallorona.jpg?rlkey=s8pcqqajzh9cswrzz20phetce&st=6w5tmv71&dl=1",
+        "https://www.dropbox.com/scl/fi/9avjlympufhn8sg67k942/lallorona.jpg?rlkey=s8pcqqajzh9cswrzz20phetce&st=6w5tmv71&dl=1",
 
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/9avjlympufhn8sg67k942/lallorona.jpg?rlkey=s8pcqqajzh9cswrzz20phetce&st=6w5tmv71&dl=1",
+        "https://www.dropbox.com/scl/fi/9avjlympufhn8sg67k942/lallorona.jpg?rlkey=s8pcqqajzh9cswrzz20phetce&st=6w5tmv71&dl=1",
+        "https://www.dropbox.com/scl/fi/9avjlympufhn8sg67k942/lallorona.jpg?rlkey=s8pcqqajzh9cswrzz20phetce&st=6w5tmv71&dl=1",
+        "https://www.dropbox.com/scl/fi/9avjlympufhn8sg67k942/lallorona.jpg?rlkey=s8pcqqajzh9cswrzz20phetce&st=6w5tmv71&dl=1",
+        "https://www.dropbox.com/scl/fi/9avjlympufhn8sg67k942/lallorona.jpg?rlkey=s8pcqqajzh9cswrzz20phetce&st=6w5tmv71&dl=1",
 
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/9avjlympufhn8sg67k942/lallorona.jpg?rlkey=s8pcqqajzh9cswrzz20phetce&st=6w5tmv71&dl=1",
+        
         
       ] 
       ];
