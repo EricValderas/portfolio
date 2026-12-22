@@ -1,24 +1,24 @@
 export const manuchaoclandestino = [
         [
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
+          "Clandestino - Manu-Chao",
+          "Desaparecido - Manu Chao",
+          "Bongo Bong - Manu Chao",
+          "Je ne t'aime plus - Manu Chao",
+          "Mentira - Manu Chao",
 
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
+          "Lágrimas de oro - Manu Chao",
+          "Mamma Call - Manu Chao",
+          "Luna y Sol - Manu Chao",
+          "Por el suelo - Manu Chao",
+          "Welcome to Tijuana - Manu Chao",
           
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
+          "Día luna...Día pena - Manu Chao",
+          "Malegría - Manu Chao",
+          "La vie à 2 - Manu Chao",
+          "Minha galera - Manu Chao",
+          "La despedida - Manu Chao",
 
-          "Sweeping Promises - Blue",
+          "El viento - Manu Chao",
        
         ],
         [
@@ -40,25 +40,25 @@ export const manuchaoclandestino = [
         "https://www.dropbox.com/scl/fi/0h09gf3bsh18u1wy8ok5a/16-Manu-Chao-El-viento.mp3?rlkey=v3olnhkqdb9t3kxy4oc4dykxu&st=rmcc891y&dl=1",
         ],
         [
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/jeo5cuwlo55luyzhmrogn/manuchaoclandestino.jpg?rlkey=ognuddojdh6411cd3nnsfy3xy&st=jkpxlgmm&dl=1",
+        "https://www.dropbox.com/scl/fi/jeo5cuwlo55luyzhmrogn/manuchaoclandestino.jpg?rlkey=ognuddojdh6411cd3nnsfy3xy&st=jkpxlgmm&dl=1",
+        "https://www.dropbox.com/scl/fi/jeo5cuwlo55luyzhmrogn/manuchaoclandestino.jpg?rlkey=ognuddojdh6411cd3nnsfy3xy&st=jkpxlgmm&dl=1",
+        "https://www.dropbox.com/scl/fi/jeo5cuwlo55luyzhmrogn/manuchaoclandestino.jpg?rlkey=ognuddojdh6411cd3nnsfy3xy&st=jkpxlgmm&dl=1",
+        "https://www.dropbox.com/scl/fi/jeo5cuwlo55luyzhmrogn/manuchaoclandestino.jpg?rlkey=ognuddojdh6411cd3nnsfy3xy&st=jkpxlgmm&dl=1",
 
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/jeo5cuwlo55luyzhmrogn/manuchaoclandestino.jpg?rlkey=ognuddojdh6411cd3nnsfy3xy&st=jkpxlgmm&dl=1",
+        "https://www.dropbox.com/scl/fi/jeo5cuwlo55luyzhmrogn/manuchaoclandestino.jpg?rlkey=ognuddojdh6411cd3nnsfy3xy&st=jkpxlgmm&dl=1",
+        "https://www.dropbox.com/scl/fi/jeo5cuwlo55luyzhmrogn/manuchaoclandestino.jpg?rlkey=ognuddojdh6411cd3nnsfy3xy&st=jkpxlgmm&dl=1",
+        "https://www.dropbox.com/scl/fi/jeo5cuwlo55luyzhmrogn/manuchaoclandestino.jpg?rlkey=ognuddojdh6411cd3nnsfy3xy&st=jkpxlgmm&dl=1",
+        "https://www.dropbox.com/scl/fi/jeo5cuwlo55luyzhmrogn/manuchaoclandestino.jpg?rlkey=ognuddojdh6411cd3nnsfy3xy&st=jkpxlgmm&dl=1",
 
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/jeo5cuwlo55luyzhmrogn/manuchaoclandestino.jpg?rlkey=ognuddojdh6411cd3nnsfy3xy&st=jkpxlgmm&dl=1",
+        "https://www.dropbox.com/scl/fi/jeo5cuwlo55luyzhmrogn/manuchaoclandestino.jpg?rlkey=ognuddojdh6411cd3nnsfy3xy&st=jkpxlgmm&dl=1",
+        "https://www.dropbox.com/scl/fi/jeo5cuwlo55luyzhmrogn/manuchaoclandestino.jpg?rlkey=ognuddojdh6411cd3nnsfy3xy&st=jkpxlgmm&dl=1",
+        "https://www.dropbox.com/scl/fi/jeo5cuwlo55luyzhmrogn/manuchaoclandestino.jpg?rlkey=ognuddojdh6411cd3nnsfy3xy&st=jkpxlgmm&dl=1",
+        "https://www.dropbox.com/scl/fi/jeo5cuwlo55luyzhmrogn/manuchaoclandestino.jpg?rlkey=ognuddojdh6411cd3nnsfy3xy&st=jkpxlgmm&dl=1",
 
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/jeo5cuwlo55luyzhmrogn/manuchaoclandestino.jpg?rlkey=ognuddojdh6411cd3nnsfy3xy&st=jkpxlgmm&dl=1",
     
       ] 
       ];
